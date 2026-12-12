@@ -262,6 +262,10 @@ main, .footer { position: relative; z-index: 3; }
 .modal-box p { text-align: left; margin-bottom: 1rem; }
 .modal-close { position: absolute; top: 0.8rem; right: 1rem; background: none; border: none; color: var(--gold); font-size: 1.8rem; cursor: pointer; line-height: 1; }
 
+.relic.weapon { border-color: rgba(192,57,43,0.55); background: radial-gradient(circle at 50% 25%, rgba(192,57,43,0.22), var(--panel) 70%); }
+.relic.weapon:hover, .relic.weapon:focus-visible { border-color: var(--crimson); box-shadow: 0 0 45px rgba(192,57,43,0.45); }
+.relic.weapon h3 { color: var(--gold-bright); }
+
 /* ============ ORACLE ============ */
 .oracle { display: flex; flex-direction: column; align-items: center; gap: 2.4rem; }
 .orb {
@@ -318,6 +322,29 @@ main, .footer { position: relative; z-index: 3; }
 .certificate .c-rank { font-family: var(--caps); color: var(--gold); letter-spacing: 0.2em; }
 .certificate .c-text { font-style: italic; color: var(--text); margin: 1.2rem auto 0; max-width: 520px; }
 .certificate .c-seal { margin-top: 1.6rem; font-family: var(--caps); font-size: 0.72rem; letter-spacing: 0.3em; color: var(--text-dim); }
+
+
+/* ============ CHRONICLE LIST ============ */
+.chronicle-list { display: grid; gap: 1.4rem; max-width: 900px; margin: 0 auto; }
+.chronicle {
+  display: grid; grid-template-columns: 110px 1fr; gap: 1.8rem; align-items: start;
+  padding: 2.2rem 2.2rem; text-decoration: none; color: var(--text);
+  border: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(122,20,20,0.2), var(--panel) 45%);
+  transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
+}
+a.chronicle:hover { transform: translateY(-4px); border-color: var(--gold); box-shadow: 0 0 40px rgba(217,180,90,0.2); }
+.chronicle .c-num { font-family: var(--display); font-size: 3.4rem; line-height: 1; color: var(--gold); text-align: center; text-shadow: 0 0 25px rgba(217,180,90,0.5); }
+.chronicle h3 { font-family: var(--display); color: var(--gold-bright); font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.2; margin: 0.3rem 0 0.7rem; }
+.chronicle p { color: var(--text-dim); font-size: 1.08rem; }
+.chronicle .go { display: inline-block; margin-top: 1rem; font-family: var(--caps); font-size: 0.72rem; letter-spacing: 0.3em; color: var(--gold-bright); }
+.chronicle.sealed { opacity: 0.55; border-style: dashed; filter: grayscale(0.6); }
+.chronicle.sealed.visible { opacity: 0.55; }
+.chronicle.sealed .c-num { color: var(--gold-dim); text-shadow: none; }
+.chronicle.sealed h3 { color: var(--text-dim); }
+@media (max-width: 720px) {
+  .chronicle { grid-template-columns: 1fr; gap: 0.6rem; padding: 1.8rem 1.4rem; text-align: center; }
+}
 
 /* ============ FOOTER ============ */
 .footer { text-align: center; padding: 4rem 1.5rem 3rem; border-top: 1px solid rgba(217,180,90,0.18); background: linear-gradient(180deg, transparent, rgba(0,0,0,0.75)); }
