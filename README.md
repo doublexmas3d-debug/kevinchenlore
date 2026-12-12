@@ -2,4 +2,4 @@
 
 The sacredlore of Kevin Chen. Hosted on GitHub Pages.
 
-[kevinchenlore.pro](url)
+[www.kevinchenlore.pro](url)
