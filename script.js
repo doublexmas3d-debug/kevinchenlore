@@ -10,7 +10,22 @@ const PAGES = [
   { href: "relics.html", id: "relics", label: "Relics" },
   { href: "oracle.html", id: "oracle", label: "The Oracle" },
   { href: "order.html", id: "order", label: "The Order" },
+  { href: "oath.html", id: "oath", label: "The Oath" },
 ];
+
+/* The Book of the Sworn lives in a public Supabase table.
+   The anon key below is public by design: the table only allows reading and adding names. */
+const BOOK = { url: "", key: "" };
+
+/* Visitor counter: GoatCounter (dashboard at https://kevinchenlore.goatcounter.com) */
+(() => {
+  if (location.hostname !== "kevinchenlore.pro" && location.hostname !== "www.kevinchenlore.pro") return;
+  const gc = document.createElement("script");
+  gc.async = true;
+  gc.src = "https://gc.zgo.at/count.js";
+  gc.dataset.goatcounter = "https://kevinchenlore.goatcounter.com/count";
+  document.head.appendChild(gc);
+})();
 
 const current = document.body.dataset.page || "home";
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -242,20 +257,64 @@ function toRoman(n) {
   return out || "N";
 }
 
-/* ---------- The Oath & certificate ---------- */
+/* ---------- The Oath, certificate and Book of the Sworn ---------- */
+const bookReady = () => BOOK.url && BOOK.key;
+const bookHeaders = () => ({ apikey: BOOK.key, Authorization: `Bearer ${BOOK.key}`, "Content-Type": "application/json" });
+
+async function loadBook() {
+  const list = document.getElementById("sworn-list");
+  const count = document.getElementById("sworn-count");
+  if (!list) return;
+  if (!bookReady()) { count.textContent = "The Book of the Sworn is still being prepared. Return soon."; return; }
+  try {
+    const res = await fetch(`${BOOK.url}/rest/v1/sworn?select=name,created_at&order=created_at.asc&limit=1000`, { headers: bookHeaders() });
+    if (!res.ok) throw new Error(res.status);
+    const rows = await res.json();
+    count.textContent = rows.length === 1 ? "One soul has sworn." : `${rows.length} souls have sworn.`;
+    list.replaceChildren(...rows.map((r) => {
+      const li = document.createElement("li");
+      const n = document.createElement("span"); n.className = "s-name"; n.textContent = r.name;
+      const d = document.createElement("span"); d.className = "s-date";
+      d.textContent = new Date(r.created_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+      li.append(n, d);
+      return li;
+    }));
+  } catch {
+    count.textContent = "The Book could not be opened just now. Try again later.";
+  }
+}
+
 (() => {
   const form = document.getElementById("oath-form");
   if (!form) return;
   const cert = document.getElementById("certificate");
+  const status = document.getElementById("oath-status");
+  const submit = document.getElementById("oath-submit");
   const titles = [
     "Seeker of the Quiet Way", "Initiate of the Watching Eye", "Acolyte of the First Silence",
     "Witness of the Ashen Plain", "Keeper of the Unanswered Wave", "Bearer of the Fourteen Stars",
   ];
+  loadBook();
 
-  form.addEventListener("submit", (e) => {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const name = form.name.value.trim();
-    if (!name) return;
+    const name = form.name.value.trim().replace(/\s+/g, " ");
+    if (name.length < 2) return;
+    submit.disabled = true;
+    status.textContent = "Writing your name in the Book…";
+    if (bookReady()) {
+      try {
+        const res = await fetch(`${BOOK.url}/rest/v1/sworn`, { method: "POST", headers: { ...bookHeaders(), Prefer: "return=minimal" }, body: JSON.stringify({ name }) });
+        if (!res.ok) throw new Error(res.status);
+        status.textContent = "Your name is written. It cannot be unwritten.";
+      } catch {
+        status.textContent = "The Book would not take your name just now. Try again later.";
+        submit.disabled = false;
+        return;
+      }
+    } else {
+      status.textContent = "The Book of the Sworn is still being prepared, so your name could not be written yet.";
+    }
     let hash = 0;
     for (const c of name.toLowerCase()) hash = (hash * 31 + c.charCodeAt(0)) >>> 0;
     cert.querySelector(".c-name").textContent = name;
@@ -266,6 +325,7 @@ function toRoman(n) {
     holyFlash();
     cert.classList.add("show");
     setTimeout(() => cert.scrollIntoView({ behavior: "smooth", block: "center" }), 300);
+    loadBook();
   });
   document.getElementById("print-cert")?.addEventListener("click", () => print());
 })();
