@@ -225,7 +225,7 @@ function holyFlash() {
     "uhhhm.",
     "ok.",
     "He has pushed his glasses up his nose. Something is about to happen to you.",
-    "Someone will offer you something shiny. You know the three words. Remember the pls.",
+    "Someone will offer you something shiny. You know the two words. Say them calmly.",
     "Put your hood up. You are not to be disturbed today. It is written.",
   ];
   let last = -1, count = parseInt(localStorage.getItem("kc_prophecies") || "0", 10);
