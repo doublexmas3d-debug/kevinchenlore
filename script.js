@@ -211,7 +211,7 @@ function holyFlash() {
     "The path you fear is the path he walked. He walked it awkwardly, and he walked it alone.",
     "Yes. But not in the way you hoped.",
     "No. And Kevin Chen is sorry, in his own way, which you will not notice.",
-    "A wave will come to you. Return it. Do not ask who it was meant for.",
+    "A hello will come to you. Answer it. Do not ask who it was meant for.",
     "What was lost will be found on the fourteenth day of the second month.",
     "Before the year turns, someone will look at you for slightly too long. This is a blessing.",
     "Kevin Chen has heard you. Kevin Chen nodded. That is all you need.",
@@ -294,7 +294,7 @@ async function loadBook() {
   const submit = document.getElementById("oath-submit");
   const titles = [
     "Seeker of the Quiet Way", "Initiate of the Watching Eye", "Acolyte of the First Silence",
-    "Witness of the Ashen Plain", "Keeper of the Unanswered Wave", "Bearer of the Fourteen Stars",
+    "Witness of the Ashen Plain", "Keeper of the Unanswered Hello", "Bearer of the Fourteen Stars",
   ];
   loadBook();
 
