@@ -420,3 +420,6 @@ a.chronicle:hover { transform: translateY(-4px); border-color: var(--gold); box-
   .certificate, .certificate * { visibility: visible; }
   .certificate { position: absolute; top: 0; left: 0; right: 0; }
 }
+
+/* The holy word is never shown in full */
+.bleep { display: inline-block; filter: blur(0.22em); user-select: none; }

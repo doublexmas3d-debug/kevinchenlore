@@ -182,7 +182,7 @@ function holyFlash() {
 
   document.querySelectorAll(".relic").forEach((r) => {
     const open = () => {
-      title.textContent = r.querySelector("h3").textContent;
+      title.innerHTML = r.querySelector("h3").innerHTML;
       body.innerHTML = r.querySelector("template").innerHTML;
       modal.classList.add("open");
       modal.querySelector(".modal-close").focus();
