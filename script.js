@@ -197,61 +197,6 @@ function holyFlash() {
   addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
 })();
 
-/* ---------- The Oracle ---------- */
-(() => {
-  const orb = document.getElementById("orb");
-  if (!orb) return;
-  const out = document.getElementById("prophecy");
-  const num = document.getElementById("prophecy-num");
-  const input = document.getElementById("question");
-
-  const prophecies = [
-    "He has already seen the answer. He chose not to say it. Respect the silence.",
-    "When the room falls quiet and no one knows what to say, know that he is near.",
-    "The path you fear is the path he walked. He walked it awkwardly, and he walked it alone.",
-    "Yes. But not in the way you hoped.",
-    "No. And Kevin Chen is sorry, in his own way, which you will not notice.",
-    "A hello will come to you. Answer it. Do not ask who it was meant for.",
-    "What was lost will be found on the fourteenth day of the second month.",
-    "Before the year turns, someone will look at you for slightly too long. This is a blessing.",
-    "Kevin Chen has heard you. Kevin Chen nodded. That is all you need.",
-    "The beast you face is not as large as the one he faced on the Ashen Plain. Stand still. Be strange. It will flee.",
-    "Your question is unworthy. Ask again, and this time mean it.",
-    "Three doors stand before you. Kevin Chen is holding all three open. Go through one, quickly.",
-    "The answer lies in the space between a hello and an answer. Wait there.",
-    "Do not seek him. He will appear at the edge of the photograph, as he always has.",
-    "It is written: the faithful shall be rewarded. It is not written when.",
-    "The stars are aligned in the shape of a man standing in the corner of a party. Your time is now.",
-    "He says nothing. He says everything. Mostly nothing.",
-    "Trust the one who does not speak first.",
-    "uhhhm.",
-    "ok.",
-    "He has pushed his glasses up his nose. Something is about to happen to you.",
-    "Someone will offer you something shiny. You know the two words. Say them calmly.",
-    "Put your hood up. You are not to be disturbed today. It is written.",
-  ];
-  let last = -1, count = parseInt(localStorage.getItem("kc_prophecies") || "0", 10);
-
-  function prophesy() {
-    let i;
-    do { i = Math.floor(Math.random() * prophecies.length); } while (i === last);
-    last = i;
-    count++;
-    localStorage.setItem("kc_prophecies", count);
-    orb.classList.remove("shake"); void orb.offsetWidth; orb.classList.add("shake");
-    out.style.opacity = 0;
-    setTimeout(() => {
-      out.textContent = prophecies[i];
-      num.textContent = `Prophecy ${toRoman(count)} has been revealed unto you`;
-      out.style.opacity = 1;
-      if (input) input.value = "";
-    }, 700);
-  }
-  orb.addEventListener("click", prophesy);
-  orb.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); prophesy(); } });
-  if (input) input.addEventListener("keydown", (e) => { if (e.key === "Enter") prophesy(); });
-})();
-
 function toRoman(n) {
   const map = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"], [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
   let out = "";
