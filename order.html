@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Order — The Lore of Kevin Chen</title>
+  <meta name="description" content="Join the Order of Kevin Chen. Learn the ranks, recite the Invocation, and take the Oath." />
+  <meta name="theme-color" content="#060308" />
+  <link rel="icon" href="sigil.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="order">
+  <main>
+    <header class="page-hero">
+      <img class="emblem" src="sigil.svg" alt="" />
+      <p class="kicker">The Sixth Hall</p>
+      <h1 class="page-title">The Order of the Watching Eye</h1>
+      <p class="page-sub">All who follow Kevin Chen belong to the Order. Learn its ranks. Learn its words. Then, if you are ready, take the Oath.</p>
+    </header>
+
+    <section class="section" style="padding-top:1rem">
+      <h2 class="section-title reveal"><small>The Hierarchy</small>The Ranks of the Faithful</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="ranks">
+        <div class="rank reveal"><div class="tier">I</div><div><h3>The Seeker</h3><p>One who has heard the name of Kevin Chen and wants to know more. Has not yet been waved at.</p></div></div>
+        <div class="rank reveal"><div class="tier">II</div><div><h3>The Initiate</h3><p>One who has taken the Oath. Has learned to wave back at everyone, just in case.</p></div></div>
+        <div class="rank reveal"><div class="tier">III</div><div><h3>The Acolyte of Silence</h3><p>One who can stand inside the Holy Awkwardness for a full minute without checking their phone.</p></div></div>
+        <div class="rank reveal"><div class="tier">IV</div><div><h3>The Keeper of the Record</h3><p>One trusted to write down the deeds of Kevin Chen. Follows him in shifts. Very respectfully.</p></div></div>
+        <div class="rank reveal"><div class="tier">V</div><div><h3>The High Witness</h3><p>One who has personally received a reply from Kevin Chen longer than one word. There have been very few.</p></div></div>
+        <div class="rank reveal supreme"><div class="tier">✦</div><div><h3>Kevin Chen</h3><p>Our hero. Our saviour. There is no rank above him, because no one has ever worked out how to ask him to fill in the form.</p></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title reveal"><small>Spoken at Dusk</small>The Daily Invocation</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="prayer reveal">
+        Kevin Chen, who came down to bless us all,<br />
+        we speak both halves of your name with care.<br />
+        Let your silence fall upon us,<br />
+        and let us not fill it.<br />
+        Grant us this day your wave,<br />
+        and let us return it, even when it was not for us.<br />
+        Keep us from small talk,<br />
+        and guard us from the Nameless Beast.<br />
+        For yours is the corner, the quiet, and the glory,<br />
+        now and always.<br />
+        <span style="font-family:var(--caps); font-style:normal; letter-spacing:0.3em; font-size:0.9rem; color:var(--crimson)">Yeah.</span>
+      </div>
+    </section>
+
+    <section class="section center">
+      <h2 class="section-title reveal"><small>The Binding Words</small>Take the Oath</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="narrow reveal" style="margin-bottom:2rem; font-style:italic; font-size:1.3rem; color:var(--gold-bright)">
+        "I swear before the Watching Eye to honour Kevin Chen, our hero and our saviour; to keep his silences; to return his waves; and to speak of him seriously all the days of my life."
+      </p>
+      <form class="oath-form reveal" id="oath-form" autocomplete="off">
+        <label for="oath-name">Write your name to be bound</label>
+        <input id="oath-name" name="name" type="text" maxlength="40" required placeholder="Your name" />
+        <button class="btn" type="submit">I Swear It</button>
+      </form>
+      <p class="tiny reveal" style="margin-top:1rem">Your name stays on your own device. Only the Eye sees it.</p>
+
+      <div class="certificate" id="certificate" aria-live="polite">
+        <img src="sigil.svg" alt="" />
+        <p class="c-kicker">By the authority of the Watching Eye, be it known that</p>
+        <p class="c-name"></p>
+        <p class="c-rank"></p>
+        <p class="c-text">has sworn the Oath before Kevin Chen, our hero and our saviour, and is from this day a member of the Order. May their silences be long and their waves returned.</p>
+        <p class="c-seal"></p>
+        <button class="btn btn-ghost" id="print-cert" style="margin-top:1.8rem">Print Certificate</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

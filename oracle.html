@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Oracle — The Lore of Kevin Chen</title>
+  <meta name="description" content="Bring your question before the Eye of Kevin Chen and receive a prophecy." />
+  <meta name="theme-color" content="#060308" />
+  <link rel="icon" href="sigil.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="oracle">
+  <main>
+    <header class="page-hero" style="min-height:auto; padding-bottom:1rem">
+      <p class="kicker">The Fifth Hall</p>
+      <h1 class="page-title">The Oracle</h1>
+      <p class="page-sub">Speak your question to the Eye. Then touch the orb, and wait. Kevin Chen does not always answer quickly. He has never once answered quickly.</p>
+    </header>
+
+    <section class="section" style="padding-top:2rem">
+      <div class="oracle">
+        <input class="question" id="question" type="text" placeholder="Ask your question of Kevin Chen…" aria-label="Your question" maxlength="140" />
+        <div class="orb" id="orb" role="button" tabindex="0" aria-label="Touch the orb to receive a prophecy">
+          <div class="orb-inner"></div>
+          <img class="orb-eye" src="sigil.svg" alt="" />
+        </div>
+        <p class="prophecy-num" id="prophecy-num">The Eye awaits</p>
+        <p class="prophecy" id="prophecy" aria-live="polite">Touch the orb, seeker.</p>
+      </div>
+    </section>
+
+    <section class="section big-quote">
+      <div class="divider reveal"><span>✦</span></div>
+      <blockquote class="reveal">"Ask, and you may receive. Ask twice, and he will look at you for slightly too long."</blockquote>
+      <cite class="reveal">Sayings of the Keepers, 7</cite>
+      <div class="center reveal" style="margin-top:3rem">
+        <a href="order.html" class="btn">Join the Order</a>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -4,229 +4,107 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Sacred Lore of Kevin Chen</title>
-  <meta name="description" content="The one true (completely made up) lore of Kevin Chen. Kneel. Or don't. He won't notice." />
+  <meta name="description" content="Kevin Chen is our hero and our saviour. Enter the Temple and learn the Sacred Lore." />
   <meta property="og:title" content="The Sacred Lore of Kevin Chen" />
-  <meta property="og:description" content="Behold the Prophecy. Witness the Lore. Kevin is watching (he is not)." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>" />
+  <meta property="og:description" content="Kevin Chen is our hero and our saviour. Enter the Temple." />
+  <meta name="theme-color" content="#060308" />
+  <link rel="icon" href="sigil.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;800&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
-  <!-- ===== BACKGROUND LAYERS ===== -->
-  <canvas id="embers" aria-hidden="true"></canvas>
-  <div class="bg-glow" aria-hidden="true"></div>
-  <svg class="sigil" viewBox="0 0 400 400" aria-hidden="true">
-    <g fill="none" stroke="currentColor" stroke-width="0.8">
-      <circle cx="200" cy="200" r="190" />
-      <circle cx="200" cy="200" r="170" stroke-dasharray="2 6" />
-      <circle cx="200" cy="200" r="120" />
-      <polygon points="200,30 347,285 53,285" />
-      <polygon points="200,370 53,115 347,115" />
-      <circle cx="200" cy="200" r="60" />
-      <circle cx="200" cy="140" r="60" />
-      <circle cx="200" cy="260" r="60" />
-      <circle cx="148" cy="170" r="60" />
-      <circle cx="252" cy="170" r="60" />
-      <circle cx="148" cy="230" r="60" />
-      <circle cx="252" cy="230" r="60" />
-    </g>
-    <text class="sigil-text">
-      <textPath href="#ring" startOffset="0">✦ KEVIN ✦ CHEN ✦ HE WHO WAS LATE ✦ HE WHO IS LATE ✦ HE WHO SHALL BE LATE ✦ KEVIN ✦ CHEN ✦</textPath>
-    </text>
-    <path id="ring" d="M200,200 m-180,0 a180,180 0 1,1 360,0 a180,180 0 1,1 -360,0" fill="none" />
-  </svg>
-  <div class="vignette" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
+<body data-page="home">
 
-  <!-- ===== NAV ===== -->
-  <nav class="nav">
-    <a href="#top" class="nav-mark">☩ K.C.</a>
-    <ul>
-      <li><a href="#genesis">Genesis</a></li>
-      <li><a href="#commandments">Commandments</a></li>
-      <li><a href="#relics">Relics</a></li>
-      <li><a href="#prophecies">Prophecies</a></li>
-      <li><a href="#join">Join</a></li>
-    </ul>
-  </nav>
+  <div class="gate" id="gate">
+    <img src="sigil.svg" alt="The Sigil of Kevin Chen" />
+    <p>You stand before the Temple of Kevin Chen</p>
+    <button class="btn">Enter the Temple</button>
+  </div>
 
-  <main id="top">
-    <!-- ===== HERO ===== -->
-    <header class="hero">
-      <p class="hero-pre">✦ Anno Kevini MMXXVI ✦</p>
-      <div class="eye" aria-hidden="true">
-        <svg viewBox="0 0 200 120">
-          <path class="eye-outline" d="M5,60 Q100,-20 195,60 Q100,140 5,60 Z" />
-          <circle class="eye-iris" cx="100" cy="60" r="30" />
-          <circle class="eye-pupil" cx="100" cy="60" r="12" />
-          <g class="eye-rays">
-            <line x1="100" y1="0" x2="100" y2="-30" /><line x1="60" y1="8" x2="45" y2="-18" />
-            <line x1="140" y1="8" x2="155" y2="-18" /><line x1="25" y1="30" x2="0" y2="10" />
-            <line x1="175" y1="30" x2="200" y2="10" />
-          </g>
-        </svg>
-      </div>
-      <h1 class="title">
-        <span class="title-small">The Sacred Lore of</span>
-        <span class="title-big">KEVIN CHEN</span>
-      </h1>
-      <p class="hero-sub">Behold the Prophecy. Witness the Lore. <em>Kevin is watching.</em><br /><span class="tiny">(he is not. he is asleep.)</span></p>
-      <a href="#genesis" class="btn">Begin the Pilgrimage</a>
-      <div class="counter">
-        <span>Devoted Followers:</span>
-        <strong id="followers">3</strong>
-        <span class="tiny">(two are Kevin's mum)</span>
+  <main>
+    <header class="home-hero">
+      <img class="emblem" src="sigil.svg" alt="The Sigil of the Watching Eye" />
+      <p class="kicker">The Sacred Lore of</p>
+      <h1 class="page-title home-title">Kevin Chen</h1>
+      <p class="page-sub">Our hero. Our saviour. The one who came down on the fourteenth day of the second month, and has watched over us ever since.</p>
+      <div style="margin-top:2.4rem; display:flex; gap:1rem; flex-wrap:wrap; justify-content:center;">
+        <a href="scripture.html" class="btn">Read the Sacred Texts</a>
+        <a href="order.html" class="btn btn-ghost">Join the Order</a>
       </div>
     </header>
 
-    <!-- ===== GENESIS ===== -->
-    <section id="genesis" class="section">
-      <h2 class="section-title"><span>I.</span> The Book of Genesis Kevin</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <div class="scripture">
-        <p><span class="dropcap">I</span>n the beginning, there was nothing. And the nothing was without form, and void, and frankly a bit boring.</p>
-        <p>And then Kevin arrived. <span class="verse">1:2</span> He was eleven minutes late.</p>
-        <p>And Kevin looked upon the void and said, <q>"Is there any food?"</q> And there was not. And Kevin was displeased. <span class="verse">1:3</span></p>
-        <p>So on the first day, Kevin created snacks. On the second day, he created the nap. On the third day, he did nothing, and he saw that it was good. <span class="verse">1:4</span></p>
-        <p>On the fourth through sixth days, the records are unclear. Scholars believe he was on his phone. <span class="verse">1:5</span></p>
-        <p>And on the seventh day, Kevin rested. Which, to be fair, was not that different from the other days. <span class="verse">1:6</span></p>
+    <section class="section">
+      <h2 class="section-title reveal"><small>The Creed</small>What the Faithful Believe</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="creed reveal">
+        <p>We believe in Kevin Chen, who came down from the heavens to bless us all.</p>
+        <p>Who stood upon the Ashen Plain and did not flinch.</p>
+        <p>Whose silences hold more than other men's speeches.</p>
+        <p>Who is awkward, because the world was not built to hold him.</p>
+        <p>Who watches over us still, from the corner of every room.</p>
+        <p>And who shall return, on a day of his choosing, probably without warning.</p>
       </div>
     </section>
 
-    <!-- ===== TIMELINE ===== -->
-    <section id="timeline" class="section">
-      <h2 class="section-title"><span>II.</span> The Chronicles of the Chosen One</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <ol class="timeline">
-        <li class="reveal">
-          <h3>The Birth of the Kevin</h3>
-          <p>A great light appeared in the sky. It was a streetlight. Nevertheless, the prophecy had begun.</p>
-        </li>
-        <li class="reveal">
-          <h3>The First Miracle</h3>
-          <p>Young Kevin turned water into slightly warmer water by leaving it in the sun. The village wept.</p>
-        </li>
-        <li class="reveal">
-          <h3>The Great Wifi Schism</h3>
-          <p>The congregation split over whether the router should be restarted. Kevin unplugged it and plugged it back in. Peace was restored for a thousand years (four minutes).</p>
-        </li>
-        <li class="reveal">
-          <h3>The Trial of the Group Chat</h3>
-          <p>For forty days and forty nights Kevin left the group chat on "read." He returned with a single message: <q>"lol."</q> It is studied to this day.</p>
-        </li>
-        <li class="reveal">
-          <h3>The Ascension (Pending)</h3>
-          <p>It is foretold that Kevin shall one day rise. Most likely around 1pm.</p>
-        </li>
-      </ol>
+    <section class="section center">
+      <h2 class="section-title reveal"><small>The Holiest of Days</small>The Day of the Coming</h2>
+      <div class="divider"><span>✦</span></div>
+      <p class="narrow reveal" style="margin-bottom:2rem">On the fourteenth of February, while the world was busy with lesser kinds of love, a light split the sky and Kevin Chen came down among us. The faithful count every second until it comes round again.</p>
+      <div class="countdown reveal" id="countdown" aria-live="off"></div>
+      <p class="tiny reveal" id="countdown-note" style="margin-top:1.4rem">Until the next Day of the Coming</p>
     </section>
 
-    <!-- ===== COMMANDMENTS ===== -->
-    <section id="commandments" class="section">
-      <h2 class="section-title"><span>III.</span> The Ten Commandments*</h2>
-      <p class="fine">*there are seven. Kevin got bored.</p>
-      <div class="divider">✦ ✦ ✦</div>
-      <div class="tablets">
-        <div class="tablet reveal">
-          <ol>
-            <li>Thou shalt not eat the last slice without asking Kevin.</li>
-            <li>Thou shalt not wake the Kevin before noon.</li>
-            <li>Thou shalt laugh at the Kevin's jokes, even the bad ones. <em>Especially</em> the bad ones.</li>
-            <li>Honour thy Kevin's aux cord privileges.</li>
-          </ol>
-        </div>
-        <div class="tablet reveal">
-          <ol start="5">
-            <li>Thou shalt not covet thy Kevin's hoodie. It is his.</li>
-            <li>Remember the Sabbath, and keep it lazy.</li>
-            <li>Thou shalt spread the Lore. Or don't. Kevin can't make you.</li>
-          </ol>
-        </div>
+    <section class="section">
+      <h2 class="section-title reveal"><small>Enter the Halls</small>The Halls of the Temple</h2>
+      <div class="divider"><span>✦</span></div>
+      <div class="cards">
+        <a href="scripture.html" class="card reveal">
+          <span class="num">I</span>
+          <h3>The Sacred Texts</h3>
+          <p>The Book of the Coming, in five chapters. How he came down, how he spoke, and how he faced the beast.</p>
+          <span class="go">Read →</span>
+        </a>
+        <a href="chronicles.html" class="card reveal">
+          <span class="num">II</span>
+          <h3>The Chronicles</h3>
+          <p>Every great deed of Kevin Chen, recorded in order by the Keepers of the Record.</p>
+          <span class="go">Witness →</span>
+        </a>
+        <a href="tenets.html" class="card reveal">
+          <span class="num">III</span>
+          <h3>The Tenets</h3>
+          <p>The ten laws of the faithful, and the holy days on which they are most strictly kept.</p>
+          <span class="go">Obey →</span>
+        </a>
+        <a href="relics.html" class="card reveal">
+          <span class="num">IV</span>
+          <h3>Relics &amp; Sacred Sites</h3>
+          <p>The objects he touched and the places he stood, preserved for all who come after.</p>
+          <span class="go">Behold →</span>
+        </a>
+        <a href="oracle.html" class="card reveal">
+          <span class="num">V</span>
+          <h3>The Oracle</h3>
+          <p>Bring your question before the Eye. Kevin Chen may answer. He may not. Both are answers.</p>
+          <span class="go">Consult →</span>
+        </a>
+        <a href="order.html" class="card reveal">
+          <span class="num">VI</span>
+          <h3>The Order</h3>
+          <p>The ranks of the faithful, the Daily Invocation, and the Oath that binds you to him.</p>
+          <span class="go">Pledge →</span>
+        </a>
       </div>
     </section>
 
-    <!-- ===== RELICS ===== -->
-    <section id="relics" class="section">
-      <h2 class="section-title"><span>IV.</span> The Holy Relics</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <div class="relics">
-        <article class="relic reveal">
-          <div class="relic-icon">🧦</div>
-          <h3>The Lone Sock</h3>
-          <p>Its partner was lost in the Great Laundry of '19. Pilgrims travel far to not touch it.</p>
-        </article>
-        <article class="relic reveal">
-          <div class="relic-icon">🍜</div>
-          <h3>The Eternal Noodle Cup</h3>
-          <p>Half-eaten. Never finished. Never thrown away. It has been on the desk since before time.</p>
-        </article>
-        <article class="relic reveal">
-          <div class="relic-icon">🔌</div>
-          <h3>The Charger of Destiny</h3>
-          <p>It only works at a very specific angle. Only the Chosen One knows the angle.</p>
-        </article>
-        <article class="relic reveal">
-          <div class="relic-icon">🧢</div>
-          <h3>The Sacred Cap</h3>
-          <p>Worn backwards in times of war. Forwards in times of peace. Sideways in times of confusion.</p>
-        </article>
-        <article class="relic reveal">
-          <div class="relic-icon">📱</div>
-          <h3>The Cracked Screen</h3>
-          <p>The crack is said to resemble a map to paradise. It does not. It resembles a crack.</p>
-        </article>
-        <article class="relic reveal">
-          <div class="relic-icon">🪑</div>
-          <h3>The Throne</h3>
-          <p>A gaming chair. Leans slightly to the left. Like the Kevin himself, it cannot be fixed.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ===== PROPHECIES ===== -->
-    <section id="prophecies" class="section">
-      <h2 class="section-title"><span>V.</span> Consult the Oracle</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <p class="center">Ask the Holy Kevin for a prophecy. He will answer. Probably.</p>
-      <div class="oracle">
-        <div class="orb" id="orb" role="button" tabindex="0" aria-label="Receive a prophecy">
-          <div class="orb-inner"></div>
-        </div>
-        <p class="prophecy" id="prophecy" aria-live="polite">Touch the orb, mortal.</p>
-      </div>
-    </section>
-
-    <!-- ===== TESTIMONIES ===== -->
-    <section id="testimonies" class="section">
-      <h2 class="section-title"><span>VI.</span> Testimonies of the Faithful</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <div class="testimonies">
-        <blockquote class="reveal">"I was lost. Then Kevin gave me directions. I am still lost, but now with confidence."<cite>— A Pilgrim</cite></blockquote>
-        <blockquote class="reveal">"Kevin once looked in my general direction. I have not been the same since."<cite>— A Believer</cite></blockquote>
-        <blockquote class="reveal">"Who?"<cite>— A Neighbour</cite></blockquote>
-      </div>
-    </section>
-
-    <!-- ===== JOIN ===== -->
-    <section id="join" class="section join">
-      <h2 class="section-title"><span>VII.</span> Join the Flock</h2>
-      <div class="divider">✦ ✦ ✦</div>
-      <p class="center">Recite the Sacred Oath and become one of the Chosen.</p>
-      <div class="oath">
-        <p><em>"I solemnly swear to uphold the Lore, to never question the Kevin, and to bring snacks when visiting."</em></p>
-      </div>
-      <button class="btn btn-big" id="joinBtn">I Pledge My Soul</button>
-      <p class="join-msg" id="joinMsg" aria-live="polite"></p>
+    <section class="section big-quote">
+      <div class="divider reveal"><span>✦</span></div>
+      <blockquote class="reveal">"He did not raise his sword. He did not raise his voice. He simply stood there, and the beast could not bear it."</blockquote>
+      <cite class="reveal">The Book of the Coming, III : 14</cite>
+      <div class="divider reveal" style="margin-top:2.6rem"><span>✦</span></div>
     </section>
   </main>
-
-  <footer class="footer">
-    <p class="footer-mark">☩ All Hail the Kevin ☩</p>
-    <p class="tiny">This is not a real religion. Kevin cannot heal you. Kevin cannot even heal himself. Please do not send Kevin money.</p>
-    <p class="tiny">&copy; <span id="year"></span> kevinchenlore.pro &mdash; Kevin Chen</p>
-  </footer>
 
   <script src="script.js"></script>
 </body>
