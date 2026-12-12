@@ -7,6 +7,7 @@ const PAGES = [
   { href: "scripture.html", id: "scripture", label: "Sacred Texts" },
   { href: "chronicles.html", id: "chronicles", label: "Chronicles" },
   { href: "tenets.html", id: "tenets", label: "Tenets" },
+  { href: "prayers.html", id: "prayers", label: "Prayers" },
   { href: "relics.html", id: "relics", label: "Relics" },
   { href: "oracle.html", id: "oracle", label: "The Oracle" },
   { href: "order.html", id: "order", label: "The Order" },
