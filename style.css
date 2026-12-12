@@ -338,6 +338,9 @@ a.chronicle:hover { transform: translateY(-4px); border-color: var(--gold); box-
 .chronicle h3 { font-family: var(--display); color: var(--gold-bright); font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.2; margin: 0.3rem 0 0.7rem; }
 .chronicle p { color: var(--text-dim); font-size: 1.08rem; }
 .chronicle .go { display: inline-block; margin-top: 1rem; font-family: var(--caps); font-size: 0.72rem; letter-spacing: 0.3em; color: var(--gold-bright); }
+.chronicle.main { border-color: rgba(192,57,43,0.6); background: linear-gradient(90deg, rgba(192,57,43,0.28), var(--panel) 55%); padding: 2.8rem 2.6rem; }
+.chronicle.main h3 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); }
+.chronicle.main .c-num { font-size: 4.2rem; color: var(--gold-bright); }
 .chronicle.sealed { opacity: 0.55; border-style: dashed; filter: grayscale(0.6); }
 .chronicle.sealed.visible { opacity: 0.55; }
 .chronicle.sealed .c-num { color: var(--gold-dim); text-shadow: none; }
