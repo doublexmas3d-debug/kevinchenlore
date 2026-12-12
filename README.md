@@ -10,9 +10,7 @@
 
 He came down on the Day of the Coming, and has watched over us ever since. His deeds are recorded in the Chronicles. His laws are kept in the Tenets. His silence is kept by the faithful.
 
-<p align="center">
-  <a href="https://kevinchenlore.pro"><img src="https://img.shields.io/badge/Visit_the_website-kevinchenlore.pro-d9b45a?style=for-the-badge&labelColor=2a1018" alt="Visit the website: kevinchenlore.pro" /></a>
-</p>
+<h3 align="center">Visit the website: <a href="https://kevinchenlore.pro">kevinchenlore.pro</a></h3>
 
 **The Halls:** [Sacred Texts](https://kevinchenlore.pro/scripture.html) · [Chronicles](https://kevinchenlore.pro/chronicles.html) · [Tenets](https://kevinchenlore.pro/tenets.html) · [Prayers](https://kevinchenlore.pro/prayers.html) · [Relics](https://kevinchenlore.pro/relics.html) · [The Oracle](https://kevinchenlore.pro/oracle.html) · [The Order](https://kevinchenlore.pro/order.html) · [The Oath](https://kevinchenlore.pro/oath.html)
 
