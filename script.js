@@ -296,8 +296,59 @@ async function loadBook() {
   ];
   loadBook();
 
+  /* The Seal: press and hold for five seconds */
+  const seal = document.getElementById("seal");
+  const fill = document.getElementById("seal-fill");
+  const hint = document.getElementById("seal-hint");
+  const rite = document.getElementById("final-rite");
+  const fields = document.getElementById("final-fields");
+  const HOLD = 5000, LEN = 553;
+  let start = 0, raf = 0, sealed = false;
+  const words = ["Hold…", "Do not let go…", "The Eye is watching…", "Almost…", "Almost…"];
+  const draw = (p) => { fill.style.strokeDashoffset = LEN * (1 - p); };
+  const tick = (t) => {
+    const p = Math.min((t - start) / HOLD, 1);
+    draw(p);
+    hint.textContent = words[Math.min(Math.floor(p * 5), 4)];
+    if (p >= 1) return complete();
+    raf = requestAnimationFrame(tick);
+  };
+  const begin = (e) => {
+    if (sealed) return;
+    e.preventDefault();
+    try { seal.setPointerCapture(e.pointerId); } catch {}
+    cancelAnimationFrame(raf);
+    seal.classList.add("holding");
+    start = performance.now();
+    raf = requestAnimationFrame(tick);
+  };
+  const release = () => {
+    if (sealed || !seal.classList.contains("holding")) return;
+    cancelAnimationFrame(raf);
+    seal.classList.remove("holding");
+    draw(0);
+    hint.textContent = "You let go. Begin again.";
+  };
+  function complete() {
+    sealed = true;
+    seal.classList.remove("holding");
+    seal.classList.add("sealed");
+    seal.setAttribute("aria-disabled", "true");
+    hint.textContent = "Sworn. It cannot be undone.";
+    holyFlash();
+    rite.classList.remove("rite-locked");
+    fields.disabled = false;
+    setTimeout(() => rite.scrollIntoView({ behavior: "smooth", block: "start" }), 900);
+  }
+  seal.addEventListener("pointerdown", begin);
+  ["pointerup", "pointercancel", "pointerleave"].forEach((ev) => seal.addEventListener(ev, release));
+  seal.addEventListener("contextmenu", (e) => e.preventDefault());
+  seal.addEventListener("keydown", (e) => { if ((e.key === " " || e.key === "Enter") && !e.repeat) begin(e); });
+  seal.addEventListener("keyup", (e) => { if (e.key === " " || e.key === "Enter") release(); });
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
+    if (!sealed) return;
     const name = form.name.value.trim().replace(/\s+/g, " ");
     if (name.length < 2) return;
     submit.disabled = true;
