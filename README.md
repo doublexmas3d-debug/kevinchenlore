@@ -1,5 +1,5 @@
 # kevinchenlore.pro
 
-The sacredlore of Kevin Chen. Hosted on GitHub Pages.
+The sacred lore of Kevin Chen. Hosted on GitHub Pages.
 
 kevinchenlore.pro
