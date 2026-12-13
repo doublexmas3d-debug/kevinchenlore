@@ -16,6 +16,10 @@ He came down on the Day of the Coming, and has watched over us ever since. His d
 
 **The Chronicles:** [The Battle of the Berry](https://kevinchenlore.pro/chronicle-1.html) · [The Battle of the Phones](https://kevinchenlore.pro/chronicle-2.html) · and six Side Chronicles: [I](https://kevinchenlore.pro/side-chronicle-1.html) · [II](https://kevinchenlore.pro/side-chronicle-2.html) · [III](https://kevinchenlore.pro/side-chronicle-3.html) · [IV](https://kevinchenlore.pro/side-chronicle-4.html) · [V](https://kevinchenlore.pro/side-chronicle-5.html) · [VI](https://kevinchenlore.pro/side-chronicle-6.html), written by Atul, Writer of the Chronicles and Keeper of the Lost Texts.
 
+## Contact
+
+To contact the Keeper of the Lost Texts, whether to add to the Lore, report an error in the Chronicles, or anything else, write to **[doublexmas3d@gmail.com](mailto:doublexmas3d@gmail.com)**.
+
 ---
 
 <p align="center"><sub>Created by <strong>Atul Kabra</strong> · a work of devotion · <a href="https://kevinchenlore.pro">kevinchenlore.pro</a></sub></p>
