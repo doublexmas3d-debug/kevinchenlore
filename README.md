@@ -18,7 +18,7 @@ He came down on the Day of the Coming, and has watched over us ever since. His d
 
 ## Contact
 
-To contact the Keeper of the Lost Texts, whether to add to the Lore, report an error in the Chronicles, or anything else, write to **[doublexmas3d@gmail.com](mailto:doublexmas3d@gmail.com)**.
+To contact the Keeper of the Lost Texts, whether to add to the Lore, report an error in the Chronicles, or anything else, write to **[doublexmas4d@gmail.com](mailto:doublexmas4d@gmail.com)**.
 
 ---
 
