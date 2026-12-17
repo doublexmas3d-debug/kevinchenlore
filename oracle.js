@@ -40,7 +40,7 @@
       name: "An Enemy",
       weights: { fuck: 4, no: 2, uhhhm: 1, ok: 1, read: 1 },
       verses: [
-        V("The Battle of the Berry", "chronicle-1.html", "Berry taunted him, and Kevin Chen did not answer. He did not blink. The Stare lasted three days and three nights, and it was Berry the Unyielding, who had never once looked away, who blinked."),
+        V("The Sacred Texts", "scripture.html", "The Beast begged him to say something. Anything. Kevin Chen said nothing at all, and the Beast could not bear it."),
         V("The Forty Days in the Wasteland", "side-chronicle-1.html", "And in a voice that was perfectly calm, and perfectly quiet, Kevin Chen said the two words, and the Whisperer had nothing left to hold on to."),
         V("The War in the Heavens", "side-chronicle-5.html", "They offered to take him home, back to the heavens. Asked if he would ever go back, he did not look up from his phone. \"no,\" he mumbled."),
       ],
@@ -48,8 +48,8 @@
         fuck: "Face them calmly. Not in anger, never in anger. Say the two words, and then walk away. It is the calm that breaks them.",
         no: "Do not give them what they want. The Titans offered him the heavens themselves, and he said \"no\" without looking up.",
         uhhhm: "Not today. Let them talk. The Whisperer talked for forty days and found nothing to hold on to.",
-        ok: "Let it go. He let Berry rage for three days and answered with a stare. You do not lose by standing still.",
-        huh: "Ask yourself why they trouble you so much. He has never once wondered about Berry.",
+        ok: "Let it go. He let the Nameless Beast beg and rage, and answered with silence. You do not lose by standing still.",
+        huh: "Ask yourself why they trouble you so much. He has never once wondered about the Whisperer.",
         read: "He has seen what they did. Let that be enough. You do not have to answer them either.",
       },
     },
@@ -121,11 +121,6 @@
     },
   };
 
-  const BERRY = {
-    word: "fuck",
-    verse: V("The Battle of the Berry", "chronicle-1.html", "The Stare lasted three days and three nights. Then Berry the Unyielding, who had never once looked away, blinked."),
-    guide: "Never Berry. You know the two words. Say them calmly.",
-  };
 
   /* ---------- helpers ---------- */
   const $ = (id) => document.getElementById(id);
@@ -141,7 +136,6 @@
   function readQuestion(q) {
     const t = q.trim().toLowerCase();
     if (!t) return null;
-    if (/\bberry\b/.test(t)) return "berry";
     if (/^(why|how|what('?s| is)? the (point|meaning)|what am i)\b/.test(t)) return "why";
     if (/^(should|shall|will|would|can|could|do|does|did|is|am|are|was|were|may|must|has|have|might)\b/.test(t)) return "yesno";
     return null;
@@ -228,8 +222,6 @@
       verse = null;
       guide = "You have asked enough for now. The Eye is resting. Go and live with what you have been told.";
       rest(60);
-    } else if (kind === "berry") {
-      ({ word, verse, guide } = BERRY);
     } else if (Math.random() < 0.05) {
       stare = true;
       guide = "He has seen your question. That is enough.";

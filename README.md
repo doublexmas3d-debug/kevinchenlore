@@ -14,7 +14,7 @@ He came down on the Day of the Coming, and has watched over us ever since. His d
 
 **The Halls:** [Sacred Texts](https://kevinchenlore.pro/scripture.html) · [Chronicles](https://kevinchenlore.pro/chronicles.html) · [Tenets](https://kevinchenlore.pro/tenets.html) · [Prayers](https://kevinchenlore.pro/prayers.html) · [Relics](https://kevinchenlore.pro/relics.html) · [The Oracle](https://kevinchenlore.pro/oracle.html) · [The Order](https://kevinchenlore.pro/order.html) · [The Oath](https://kevinchenlore.pro/oath.html)
 
-**The Chronicles:** [The Battle of the Berry](https://kevinchenlore.pro/chronicle-1.html) · [The Battle of the Phones](https://kevinchenlore.pro/chronicle-2.html) · and six Side Chronicles: [I](https://kevinchenlore.pro/side-chronicle-1.html) · [II](https://kevinchenlore.pro/side-chronicle-2.html) · [III](https://kevinchenlore.pro/side-chronicle-3.html) · [IV](https://kevinchenlore.pro/side-chronicle-4.html) · [V](https://kevinchenlore.pro/side-chronicle-5.html) · [VI](https://kevinchenlore.pro/side-chronicle-6.html), written by Atul, Writer of the Chronicles and Keeper of the Lost Texts.
+**The Chronicles:** [The Battle of the Phones](https://kevinchenlore.pro/chronicle-2.html) · and six Side Chronicles: [I](https://kevinchenlore.pro/side-chronicle-1.html) · [II](https://kevinchenlore.pro/side-chronicle-2.html) · [III](https://kevinchenlore.pro/side-chronicle-3.html) · [IV](https://kevinchenlore.pro/side-chronicle-4.html) · [V](https://kevinchenlore.pro/side-chronicle-5.html) · [VI](https://kevinchenlore.pro/side-chronicle-6.html), written by Atul, Writer of the Chronicles and Keeper of the Lost Texts.
 
 ## Contact
 
@@ -22,4 +22,6 @@ To contact the Keeper of the Lost Texts, whether to add to the Lore, report an e
 
 ---
 
-<p align="center"><sub>Created by <strong>Atul Kabra</strong> · a work of devotion · <a href="https://kevinchenlore.pro">kevinchenlore.pro</a></sub></p>
+<p align="center"><sub>The Sacred Lore of Kevin Chen is a work of fiction, written in good humour among friends. None of the events, characters or quotations described here are real, and nothing here is intended to cause offence or disrespect to anyone.</sub></p>
+
+<p align="center"><sub>Created by <strong>Atul Kabra</strong> · <a href="https://kevinchenlore.pro">kevinchenlore.pro</a></sub></p>

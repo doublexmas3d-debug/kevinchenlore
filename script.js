@@ -56,7 +56,7 @@ const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       <img src="sigil.svg" alt="" />
       <p class="footer-mark">Kevin Chen Watches Over Us</p>
       <ul class="footer-links">${PAGES.map((p) => `<li><a href="${p.href}">${p.label}</a></li>`).join("")}</ul>
-      <p class="tiny">The Sacred Lore of Kevin Chen is a work of devotion.</p>
+      <p class="tiny disclaimer">The Sacred Lore of Kevin Chen is a work of fiction, written in good humour among friends. None of the events, characters or quotations described on this site are real, and nothing here is intended to cause offence or disrespect to anyone.</p>
       <p class="tiny">&copy; ${new Date().getFullYear()} kevinchenlore.pro &mdash; Year ${yearsSinceComing()} of the Lore</p>
       <p class="tiny footer-credit">Created by Atul Kabra</p>
     </footer>`;

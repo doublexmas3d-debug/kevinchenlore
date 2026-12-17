@@ -496,3 +496,5 @@ a.chronicle:hover { transform: translateY(-4px); border-color: var(--gold); box-
   .answer-card { padding: 2.4rem 1.3rem 2rem; }
 }
 @media (max-width: 420px) { .trouble .t-desc { font-size: 0.85rem; } }
+
+.footer .disclaimer { max-width: 640px; margin-left: auto; margin-right: auto; line-height: 1.55; }
